@@ -3,23 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>あなたの名前 | ホームページ</title>
+  <title>あなたの名前 | Portfolio</title>
   <meta name="description" content="あなたの名前のプロフィールと作品集です。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- ぼかしの背景 -->
+  <div class="blobs" aria-hidden="true">
+    <span class="blob blob-pink"></span>
+    <span class="blob blob-peach"></span>
+    <span class="blob blob-sage"></span>
+    <span class="blob blob-lavender"></span>
+  </div>
+
   <!-- ヘッダー -->
   <header class="site-header">
-    <a href="#top" class="logo">あなたの名前</a>
+    <a href="#top" class="logo">Your Name</a>
     <nav>
       <ul class="nav-list">
-        <li><a href="#about">プロフィール</a></li>
-        <li><a href="#works">作品</a></li>
-        <li><a href="#contact">連絡先</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -28,54 +36,82 @@
 
     <!-- トップ -->
     <section class="hero">
-      <div class="hero-avatar" aria-hidden="true">🌿</div>
-      <p class="hero-hello">はじめまして</p>
-      <h1 class="hero-name">あなたの名前</h1>
-      <p class="hero-tagline">ここにひとことキャッチコピーを入れます。<br>例：「暮らしに寄りそう、小さなアプリを作っています。」</p>
+      <p class="hero-side" aria-hidden="true">Vol. 01 — <span id="year-side"></span></p>
+      <p class="hero-welcome">Welcome to</p>
+      <h1 class="hero-title">
+        <span class="hero-script">my</span>
+        <span class="hero-serif">Portfolio</span>
+      </h1>
+      <p class="hero-name">あなたの名前</p>
+      <p class="hero-tagline">ここにひとことキャッチコピーを入れます。<br>例：花と光のように、やさしく寄りそうものづくりを。</p>
+      <a href="#about" class="scroll-down">scroll</a>
     </section>
 
     <!-- プロフィール -->
     <section id="about" class="section">
-      <h2 class="section-title"><span>About</span>プロフィール</h2>
-      <div class="about-card">
-        <p>
-          ここに自己紹介文を書きます。どんなことをしているのか、何が好きなのか、
-          どんな想いでものづくりをしているのかなど、2〜4文くらいがちょうどよい長さです。
-        </p>
-        <dl class="about-list">
-          <div><dt>住んでいるところ</dt><dd>〇〇県</dd></div>
-          <div><dt>しごと</dt><dd>〇〇〇〇</dd></div>
-          <div><dt>すきなもの</dt><dd>コーヒー、散歩、植物</dd></div>
-        </dl>
-        <ul class="tag-list">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>デザイン</li>
-        </ul>
+      <header class="section-head">
+        <span class="section-num">01</span>
+        <h2><span class="script">About</span><span class="ja">プロフィール</span></h2>
+      </header>
+
+      <div class="about">
+        <div class="about-visual" aria-hidden="true">
+          <div class="arch">
+            <span class="arch-bloom"></span>
+          </div>
+          <p class="about-caption">quiet &amp; bloom</p>
+        </div>
+
+        <div class="about-text">
+          <p class="lead">
+            ここに自己紹介文を書きます。どんなことをしているのか、何が好きなのか、
+            どんな想いでものづくりをしているのかなど、2〜4文くらいがちょうどよい長さです。
+          </p>
+          <dl class="about-list">
+            <div><dt>Location</dt><dd>〇〇県</dd></div>
+            <div><dt>Work</dt><dd>〇〇〇〇</dd></div>
+            <div><dt>Favorite</dt><dd>花、やわらかな朝の光、コーヒー</dd></div>
+          </dl>
+          <ul class="tag-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Design</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- 作品 -->
     <section id="works" class="section">
-      <h2 class="section-title"><span>Works</span>作品</h2>
+      <header class="section-head">
+        <span class="section-num">02</span>
+        <h2><span class="script">Works</span><span class="ja">作品</span></h2>
+      </header>
+
       <div class="works-grid">
 
         <article class="work-card">
-          <div class="work-thumb" aria-hidden="true">⏰</div>
+          <div class="work-thumb thumb-pink">
+            <span class="thumb-label">Simple<br>Alarm</span>
+          </div>
           <div class="work-body">
+            <p class="work-no">No. 01 — Web App</p>
             <h3>Simple Alarm</h3>
             <p>シンプルで使いやすいアラーム時計のWebアプリ。時刻を設定してスイッチを入れるだけ。</p>
             <ul class="tag-list small">
               <li>HTML</li><li>CSS</li><li>JavaScript</li>
             </ul>
-            <a class="work-link" href="../index.html">アプリを見る →</a>
+            <a class="work-link" href="../index.html">View project <span>→</span></a>
           </div>
         </article>
 
         <article class="work-card">
-          <div class="work-thumb" aria-hidden="true">🌱</div>
+          <div class="work-thumb thumb-peach">
+            <span class="thumb-label">Coming<br>soon</span>
+          </div>
           <div class="work-body">
+            <p class="work-no">No. 02 — Category</p>
             <h3>作品タイトル</h3>
             <p>ここに作品の説明を書きます。何を作ったか、どんな工夫をしたかなど。</p>
             <ul class="tag-list small">
@@ -86,8 +122,11 @@
         </article>
 
         <article class="work-card">
-          <div class="work-thumb" aria-hidden="true">☕</div>
+          <div class="work-thumb thumb-sage">
+            <span class="thumb-label">Coming<br>soon</span>
+          </div>
           <div class="work-body">
+            <p class="work-no">No. 03 — Category</p>
             <h3>作品タイトル</h3>
             <p>ここに作品の説明を書きます。何を作ったか、どんな工夫をしたかなど。</p>
             <ul class="tag-list small">
@@ -102,12 +141,17 @@
 
     <!-- 連絡先 -->
     <section id="contact" class="section">
-      <h2 class="section-title"><span>Contact</span>連絡先</h2>
+      <header class="section-head">
+        <span class="section-num">03</span>
+        <h2><span class="script">Contact</span><span class="ja">連絡先</span></h2>
+      </header>
+
       <div class="contact-card">
+        <p class="contact-big">Let's create <em>something lovely</em> together.</p>
         <p>お気軽にご連絡ください。</p>
         <ul class="contact-links">
           <li><a href="https://github.com/reirapu0816-glitch" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="#" target="_blank" rel="noopener">X（Twitter）</a></li>
+          <li><a href="https://www.pinterest.jp/reirapu0816/" target="_blank" rel="noopener">Pinterest</a></li>
           <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
         </ul>
       </div>
@@ -116,11 +160,14 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> あなたの名前</p>
+    <p class="footer-script">thank you</p>
+    <p>&copy; <span id="year"></span> Your Name</p>
   </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    const y = new Date().getFullYear();
+    document.getElementById('year').textContent = y;
+    document.getElementById('year-side').textContent = y;
   </script>
 </body>
 </html>
