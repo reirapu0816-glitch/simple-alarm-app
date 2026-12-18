@@ -14,6 +14,7 @@
 
   --serif-en: 'Cormorant Garamond', 'Times New Roman', serif;
   --script: 'Pinyon Script', cursive;
+  --heading-en: 'Playfair Display', 'Times New Roman', serif; /* セクション見出し */
   --serif-ja: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
   --sans-ja: 'Zen Kaku Gothic New', 'Hiragino Sans', 'Yu Gothic', sans-serif;
 }
@@ -240,10 +241,12 @@ strong { font-weight: 500; background: linear-gradient(transparent 60%, var(--ro
 .section-head h2 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 20px; }
 
 .section-head .script {
-  font-family: var(--script);
+  font-family: var(--heading-en);
+  font-style: italic;
   font-weight: 400;
-  font-size: clamp(2.8rem, 6.5vw, 4.2rem);
-  line-height: 1.15;
+  font-size: clamp(2.2rem, 5vw, 3.3rem);
+  line-height: 1.2;
+  letter-spacing: 0.01em;
 }
 
 .section-head .ja {
