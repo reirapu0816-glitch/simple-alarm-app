@@ -1,0 +1,273 @@
+/* ===== 色やフォントはここでまとめて変更できます ===== */
+:root {
+  --bg: #f7f3ec;          /* 背景（生成り色） */
+  --surface: #fffdf9;     /* カードの色 */
+  --text: #4a4037;        /* 文字（こげ茶） */
+  --text-soft: #8a7d70;   /* 薄い文字 */
+  --accent: #8fa88a;      /* アクセント（セージグリーン） */
+  --accent-soft: #e4ebdf; /* 薄いアクセント */
+  --beige: #eadfce;       /* ベージュ */
+  --radius: 20px;
+  --shadow: 0 6px 24px rgba(120, 100, 80, 0.08);
+  --font: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+}
+
+a { color: inherit; }
+
+/* ===== ヘッダー ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 28px;
+  background: rgba(247, 243, 236, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--beige);
+}
+
+.logo {
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.nav-list {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+}
+
+.nav-list a {
+  text-decoration: none;
+  font-size: 0.92rem;
+  color: var(--text-soft);
+  transition: color 0.2s;
+}
+
+.nav-list a:hover { color: var(--accent); }
+
+/* ===== トップ ===== */
+.hero {
+  text-align: center;
+  padding: 100px 24px 80px;
+  background:
+    radial-gradient(circle at 20% 30%, var(--accent-soft) 0, transparent 40%),
+    radial-gradient(circle at 80% 70%, var(--beige) 0, transparent 40%);
+}
+
+.hero-avatar {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  display: grid;
+  place-items: center;
+  font-size: 3.4rem;
+  border: 6px solid var(--accent-soft);
+}
+
+.hero-hello {
+  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+}
+
+.hero-name {
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  font-weight: 700;
+  margin: 4px 0 16px;
+}
+
+.hero-tagline {
+  color: var(--text-soft);
+}
+
+/* ===== セクション共通 ===== */
+.section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 72px 24px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.section-title span {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--accent);
+  letter-spacing: 0.3em;
+  font-weight: 500;
+}
+
+/* ===== プロフィール ===== */
+.about-card,
+.contact-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 40px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.about-list {
+  margin: 28px 0;
+  border-top: 1px dashed var(--beige);
+}
+
+.about-list div {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--beige);
+}
+
+.about-list dt {
+  width: 9em;
+  flex-shrink: 0;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.tag-list li {
+  background: var(--accent-soft);
+  color: #5d7358;
+  padding: 2px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.tag-list.small li { font-size: 0.78rem; padding: 0 12px; }
+
+/* ===== 作品 ===== */
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.work-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(120, 100, 80, 0.14);
+}
+
+.work-thumb {
+  height: 150px;
+  display: grid;
+  place-items: center;
+  font-size: 3.4rem;
+  background: linear-gradient(135deg, var(--accent-soft), var(--beige));
+}
+
+.work-body {
+  padding: 22px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.work-body h3 { font-size: 1.15rem; }
+
+.work-body p {
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.work-link {
+  align-self: flex-start;
+  margin-top: 6px;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.work-link:hover { text-decoration: underline; }
+.work-link.muted { color: var(--text-soft); font-weight: 400; }
+
+/* ===== 連絡先 ===== */
+.contact-card { text-align: center; }
+
+.contact-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.contact-links a {
+  display: inline-block;
+  padding: 10px 26px;
+  border-radius: 999px;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+.contact-links a:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ===== フッター ===== */
+.site-footer {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--text-soft);
+  font-size: 0.85rem;
+  border-top: 1px solid var(--beige);
+}
+
+/* ===== スマホ ===== */
+@media (max-width: 600px) {
+  .site-header { flex-direction: column; padding: 12px 16px; gap: 4px; }
+  .nav-list { gap: 16px; }
+  .hero { padding: 64px 20px 56px; }
+  .about-card, .contact-card { padding: 28px 22px; }
+  .about-list div { flex-direction: column; gap: 0; }
+}

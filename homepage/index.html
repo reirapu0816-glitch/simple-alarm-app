@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>あなたの名前 | ホームページ</title>
+  <meta name="description" content="あなたの名前のプロフィールと作品集です。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <a href="#top" class="logo">あなたの名前</a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#about">プロフィール</a></li>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#contact">連絡先</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- トップ -->
+    <section class="hero">
+      <div class="hero-avatar" aria-hidden="true">🌿</div>
+      <p class="hero-hello">はじめまして</p>
+      <h1 class="hero-name">あなたの名前</h1>
+      <p class="hero-tagline">ここにひとことキャッチコピーを入れます。<br>例：「暮らしに寄りそう、小さなアプリを作っています。」</p>
+    </section>
+
+    <!-- プロフィール -->
+    <section id="about" class="section">
+      <h2 class="section-title"><span>About</span>プロフィール</h2>
+      <div class="about-card">
+        <p>
+          ここに自己紹介文を書きます。どんなことをしているのか、何が好きなのか、
+          どんな想いでものづくりをしているのかなど、2〜4文くらいがちょうどよい長さです。
+        </p>
+        <dl class="about-list">
+          <div><dt>住んでいるところ</dt><dd>〇〇県</dd></div>
+          <div><dt>しごと</dt><dd>〇〇〇〇</dd></div>
+          <div><dt>すきなもの</dt><dd>コーヒー、散歩、植物</dd></div>
+        </dl>
+        <ul class="tag-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>デザイン</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 作品 -->
+    <section id="works" class="section">
+      <h2 class="section-title"><span>Works</span>作品</h2>
+      <div class="works-grid">
+
+        <article class="work-card">
+          <div class="work-thumb" aria-hidden="true">⏰</div>
+          <div class="work-body">
+            <h3>Simple Alarm</h3>
+            <p>シンプルで使いやすいアラーム時計のWebアプリ。時刻を設定してスイッチを入れるだけ。</p>
+            <ul class="tag-list small">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <a class="work-link" href="../index.html">アプリを見る →</a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-thumb" aria-hidden="true">🌱</div>
+          <div class="work-body">
+            <h3>作品タイトル</h3>
+            <p>ここに作品の説明を書きます。何を作ったか、どんな工夫をしたかなど。</p>
+            <ul class="tag-list small">
+              <li>タグ</li>
+            </ul>
+            <span class="work-link muted">準備中</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-thumb" aria-hidden="true">☕</div>
+          <div class="work-body">
+            <h3>作品タイトル</h3>
+            <p>ここに作品の説明を書きます。何を作ったか、どんな工夫をしたかなど。</p>
+            <ul class="tag-list small">
+              <li>タグ</li>
+            </ul>
+            <span class="work-link muted">準備中</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 連絡先 -->
+    <section id="contact" class="section">
+      <h2 class="section-title"><span>Contact</span>連絡先</h2>
+      <div class="contact-card">
+        <p>お気軽にご連絡ください。</p>
+        <ul class="contact-links">
+          <li><a href="https://github.com/reirapu0816-glitch" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="#" target="_blank" rel="noopener">X（Twitter）</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> あなたの名前</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
