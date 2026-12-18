@@ -1,17 +1,17 @@
 /* ===== 色やフォントはここでまとめて変更できます ===== */
 :root {
-  --bg: #fbf9f7;          /* Ivory（背景） */
-  --surface: #fffdf9;     /* カード */
-  --text: #3f2e2a;        /* 文字（濃いブラウン） */
-  --text-soft: #8c7770;   /* 薄い文字 */
-  --line: #ecdfdb;        /* 細い線 */
-  /* ラナンキュラスの写真に合わせて、白・アイボリーとブラッシュピンクに絞っています */
-  --rose: #f3d6d6;        /* ブラッシュピンク */
-  --dusty: #c4848f;       /* ダスティローズ（アクセント） */
-  --peach: #f7e3df;       /* 淡いピンクベージュ */
-  --blue: #eee8e4;        /* グレージュ */
-  --lilac: #f2dde0;       /* 淡いローズ */
-  --cream: #f5eee8;       /* アイボリー */
+  /* ピーチ×ピンクのあたたかい配色 */
+  --bg: #fdf5ef;          /* 背景（ピーチがかったクリーム） */
+  --surface: #fffaf6;     /* カード */
+  --text: #4d2430;        /* 文字（ワイン色） */
+  --text-soft: #9b7474;   /* 薄い文字 */
+  --line: #f2ddd4;        /* 細い線 */
+  --rose: #f8d4d0;        /* ブラッシュピンク */
+  --dusty: #d9767c;       /* コーラルピンク（アクセント） */
+  --peach: #fbdcc8;       /* ピーチ */
+  --blue: #fde9de;        /* 淡いアプリコット */
+  --lilac: #f7d3d3;       /* 淡いローズ */
+  --cream: #fdf0e6;       /* クリーム */
 
   --serif-en: 'Cormorant Garamond', 'Times New Roman', serif;
   --script: 'Pinyon Script', cursive;
@@ -89,7 +89,7 @@ strong { font-weight: 500; background: linear-gradient(transparent 60%, var(--ro
   align-items: center;
   padding: 60px 6vw 120px;
   background:
-    linear-gradient(90deg, rgba(251, 249, 247, .96) 0%, rgba(251, 249, 247, .82) 38%, rgba(251, 249, 247, 0) 66%),
+    linear-gradient(90deg, rgba(253, 245, 239, .96) 0%, rgba(253, 245, 239, .82) 38%, rgba(253, 245, 239, 0) 66%),
     url('images/hero-ranunculus.jpg') right center / cover no-repeat;
   margin-top: -66px;
   padding-top: 126px;
@@ -334,7 +334,7 @@ strong { font-weight: 500; background: linear-gradient(transparent 60%, var(--ro
   text-align: center;
   padding: 60px 24px;
   background:
-    linear-gradient(rgba(251, 249, 247, .35), rgba(251, 249, 247, .35)),
+    linear-gradient(rgba(253, 245, 239, .35), rgba(253, 245, 239, .35)),
     url('images/petals.jpg') center / cover no-repeat;
 }
 
@@ -683,7 +683,7 @@ details > :not(summary) { padding: 0 22px 22px; }
   padding: 80px 40px;
   border-radius: 28px;
   background:
-    linear-gradient(rgba(251, 249, 247, .72), rgba(251, 249, 247, .72)),
+    linear-gradient(rgba(253, 245, 239, .72), rgba(253, 245, 239, .72)),
     url('images/petals.jpg') center / cover no-repeat;
 }
 .contact-big {
@@ -722,6 +722,43 @@ details > :not(summary) { padding: 0 22px 22px; }
 }
 .footer-script { font-family: var(--script); font-size: 2.4rem; color: var(--dusty); letter-spacing: 0; }
 
+/* ===== 装飾（ふんわりした形・カーブ・キラキラ） ===== */
+.arch {
+  border-radius: 58% 42% 52% 48% / 46% 54% 46% 54%;
+  box-shadow: -18px 18px 0 var(--peach);
+}
+.values-visual { border-radius: 60% 40% 55% 45% / 50% 55% 45% 50%; }
+
+.section-head { position: relative; }
+.section-head::after {
+  content: '✦';
+  position: absolute;
+  left: -4px;
+  top: -14px;
+  color: var(--dusty);
+  font-size: 18px;
+}
+
+/* クリーム色の背景＋上端をカーブさせるセクション */
+#experience, #strengths, #interests {
+  max-width: none;
+  background: var(--cream);
+  padding-left: max(32px, calc((100% - 1016px) / 2));
+  padding-right: max(32px, calc((100% - 1016px) / 2));
+  border-radius: 50% 50% 0 0 / 70px 70px 0 0;
+}
+.interlude { border-radius: 0 0 50% 50% / 0 0 60px 60px; }
+
+.stat { background: var(--peach); border-radius: 28px 28px 28px 8px; }
+.stat:nth-child(2) { background: var(--peach); }
+.stat:first-child { background: var(--dusty); color: #fff; }
+.stat:first-child .stat-label { color: #fff; }
+
+.belief { background: linear-gradient(135deg, var(--rose), var(--peach)); }
+.domain-index a { border-radius: 22px 22px 22px 6px; }
+.chips li { border-color: var(--rose); background: #fff; }
+.contact-links a { border-color: var(--dusty); }
+
 /* ===== タブレット ===== */
 @media (max-width: 960px) {
   .site-header { flex-direction: column; gap: 6px; padding: 12px 20px; }
@@ -748,12 +785,14 @@ details > :not(summary) { padding: 0 22px 22px; }
     padding: 110px 22px 120px;
     align-items: flex-end;
     background:
-      linear-gradient(180deg, rgba(251, 249, 247, .2) 0%, rgba(251, 249, 247, .88) 42%, rgba(251, 249, 247, .97) 100%),
+      linear-gradient(180deg, rgba(253, 245, 239, .2) 0%, rgba(253, 245, 239, .88) 42%, rgba(253, 245, 239, .97) 100%),
       url('images/hero-ranunculus.jpg') 78% top / auto 52vh no-repeat,
       var(--bg);
   }
   .hero-last { letter-spacing: 0.3em; }
   .section { padding: 80px 20px; }
+  #experience, #strengths, #interests { padding-left: 20px; padding-right: 20px; border-radius: 50% 50% 0 0 / 36px 36px 0 0; }
+  .arch { box-shadow: -12px 12px 0 var(--peach); }
   .interlude { min-height: 34vh; }
   .interlude-text { font-size: 1.02rem; letter-spacing: 0.08em; }
   .section-head { gap: 14px; margin-bottom: 40px; }
