@@ -3,30 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>あなたの名前 | Portfolio</title>
-  <meta name="description" content="あなたの名前のプロフィールと作品集です。">
+  <title>Ai Patricia Figueroa | フィゲロア 愛パトリシア</title>
+  <meta name="description" content="日本とペルーにルーツを持ち、名古屋を拠点に教育・人材育成・コミュニティ・デザインの領域で活動するフィゲロア愛パトリシアのパーソナルサイトです。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ぼかしの背景 -->
   <div class="blobs" aria-hidden="true">
-    <span class="blob blob-pink"></span>
+    <span class="blob blob-rose"></span>
     <span class="blob blob-peach"></span>
-    <span class="blob blob-sage"></span>
-    <span class="blob blob-lavender"></span>
+    <span class="blob blob-blue"></span>
+    <span class="blob blob-lilac"></span>
   </div>
 
-  <!-- ヘッダー -->
   <header class="site-header">
-    <a href="#top" class="logo">Your Name</a>
-    <nav>
+    <a href="#top" class="logo">Ai Patricia</a>
+    <nav aria-label="サイト内メニュー">
       <ul class="nav-list">
         <li><a href="#about">About</a></li>
-        <li><a href="#works">Works</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#strengths">Strengths</a></li>
+        <li><a href="#values">Values</a></li>
+        <li><a href="#interests">Interests</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -34,125 +37,566 @@
 
   <main id="top">
 
-    <!-- トップ -->
+    <!-- ===================== 01 HOME ===================== -->
     <section class="hero">
-      <p class="hero-side" aria-hidden="true">Vol. 01 — <span id="year-side"></span></p>
-      <p class="hero-welcome">Welcome to</p>
+      <p class="hero-side" aria-hidden="true">Japan × Peru — Based in Nagoya</p>
+      <p class="hero-hello">Hello, I'm</p>
       <h1 class="hero-title">
-        <span class="hero-script">my</span>
-        <span class="hero-serif">Portfolio</span>
+        <span class="hero-first">Ai Patricia</span>
+        <span class="hero-last">Figueroa</span>
       </h1>
-      <p class="hero-name">あなたの名前</p>
-      <p class="hero-tagline">ここにひとことキャッチコピーを入れます。<br>例：花と光のように、やさしく寄りそうものづくりを。</p>
+      <p class="hero-copy">人の可能性を広げ、<br class="sp">成長できる環境をつくる。</p>
+      <p class="hero-fields">Education / Human Development / Community / Creative</p>
+      <p class="hero-message">
+        人とのつながりを大切にしながら、一人ひとりが自分の可能性に気づき、自分らしく挑戦できる環境をつくる。<br>
+        教育、人材育成、組織づくり、コミュニティ、デザインなど、これまでのさまざまな経験を生かし、
+        人と人、人と学び、人と新しい可能性をつなぐ活動をしています。
+      </p>
+      <p class="hero-name">フィゲロア 愛パトリシア<span>Japan × Peru ｜ Based in Nagoya</span></p>
       <a href="#about" class="scroll-down">scroll</a>
     </section>
 
-    <!-- プロフィール -->
+    <!-- ===================== 02 ABOUT ===================== -->
     <section id="about" class="section">
       <header class="section-head">
-        <span class="section-num">01</span>
-        <h2><span class="script">About</span><span class="ja">プロフィール</span></h2>
+        <span class="section-num">02</span>
+        <h2><span class="script">About Me</span><span class="ja">私について</span></h2>
       </header>
 
       <div class="about">
         <div class="about-visual" aria-hidden="true">
-          <div class="arch">
-            <span class="arch-bloom"></span>
-          </div>
-          <p class="about-caption">quiet &amp; bloom</p>
+          <div class="arch"><span class="arch-bloom"></span></div>
+          <p class="visual-caption">people &amp; bloom</p>
         </div>
 
-        <div class="about-text">
-          <p class="lead">
-            ここに自己紹介文を書きます。どんなことをしているのか、何が好きなのか、
-            どんな想いでものづくりをしているのかなど、2〜4文くらいがちょうどよい長さです。
-          </p>
-          <dl class="about-list">
-            <div><dt>Location</dt><dd>〇〇県</dd></div>
-            <div><dt>Work</dt><dd>〇〇〇〇</dd></div>
-            <div><dt>Favorite</dt><dd>花、やわらかな朝の光、コーヒー</dd></div>
-          </dl>
-          <ul class="tag-list">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Design</li>
-          </ul>
+        <div class="about-text prose">
+          <h3 class="lead-title">はじめまして、<br>フィゲロア愛パトリシアです。</h3>
+          <p>日本とペルーにルーツを持ち、愛知県名古屋市を拠点にフリーランスとして活動しています。</p>
+          <p>小学校卒業後にペルーに留学し、大学時代にはスペインとペルーへの留学も経験しました。幼い頃から異なる文化や価値観を持つ人たちに触れ、世界各地に家族がいる環境で育ちました。</p>
+          <p>社会人になってからは、南米専門の旅行会社、役員秘書、IT企業でのアセットマネジメントなど、さまざまな仕事を経験してきました。</p>
+          <p>フリーランスに転身してからは、デザインやSNS運用、プロジェクト運営に携わり、現在は教育事業を中心に、受講生支援、人材採用・育成、チームマネジメント、カリキュラム開発、コミュニティ運営などに取り組んでいます。また、コーチング事業における人事業務や、高校生・大学生への教育支援、講師活動なども経験しています。</p>
+          <p>これまでの仕事は一つの職種にとどまらず、幅広い領域にわたっていますが、その中で一貫して大切にしてきたのは<strong>「人」</strong>です。</p>
+          <p>人が自分の可能性に気づく瞬間や、これまでできなかったことができるようになる瞬間、新しい一歩を踏み出す姿に関われることに、喜びややりがいを感じています。</p>
         </div>
+      </div>
+
+      <div class="profile-card">
+        <p class="card-label">Personal Profile</p>
+        <dl class="profile-list">
+          <div><dt>Name</dt><dd>フィゲロア 愛パトリシア</dd></div>
+          <div><dt>Birthday</dt><dd>1993年8月6日</dd></div>
+          <div><dt>Base</dt><dd>愛知県名古屋市</dd></div>
+          <div><dt>Roots</dt><dd>日本・ペルー</dd></div>
+          <div><dt>Work Style</dt><dd>Freelance</dd></div>
+          <div><dt>MBTI</dt><dd>ENFP</dd></div>
+          <div class="wide"><dt>CliftonStrengths</dt><dd>成長促進・共感性・親密性・着想・慎重さ</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- 作品 -->
-    <section id="works" class="section">
-      <header class="section-head">
-        <span class="section-num">02</span>
-        <h2><span class="script">Works</span><span class="ja">作品</span></h2>
-      </header>
-
-      <div class="works-grid">
-
-        <article class="work-card">
-          <div class="work-thumb thumb-pink">
-            <span class="thumb-label">Simple<br>Alarm</span>
-          </div>
-          <div class="work-body">
-            <p class="work-no">No. 01 — Web App</p>
-            <h3>Simple Alarm</h3>
-            <p>シンプルで使いやすいアラーム時計のWebアプリ。時刻を設定してスイッチを入れるだけ。</p>
-            <ul class="tag-list small">
-              <li>HTML</li><li>CSS</li><li>JavaScript</li>
-            </ul>
-            <a class="work-link" href="../index.html">View project <span>→</span></a>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb thumb-peach">
-            <span class="thumb-label">Coming<br>soon</span>
-          </div>
-          <div class="work-body">
-            <p class="work-no">No. 02 — Category</p>
-            <h3>作品タイトル</h3>
-            <p>ここに作品の説明を書きます。何を作ったか、どんな工夫をしたかなど。</p>
-            <ul class="tag-list small">
-              <li>タグ</li>
-            </ul>
-            <span class="work-link muted">準備中</span>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-thumb thumb-sage">
-            <span class="thumb-label">Coming<br>soon</span>
-          </div>
-          <div class="work-body">
-            <p class="work-no">No. 03 — Category</p>
-            <h3>作品タイトル</h3>
-            <p>ここに作品の説明を書きます。何を作ったか、どんな工夫をしたかなど。</p>
-            <ul class="tag-list small">
-              <li>タグ</li>
-            </ul>
-            <span class="work-link muted">準備中</span>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- 連絡先 -->
-    <section id="contact" class="section">
+    <!-- ===================== 03 STORY ===================== -->
+    <section id="story" class="section">
       <header class="section-head">
         <span class="section-num">03</span>
-        <h2><span class="script">Contact</span><span class="ja">連絡先</span></h2>
+        <h2><span class="script">My Story</span><span class="ja">これまでの人生とキャリア</span></h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="chapter">
+          <div class="chapter-mark tone-blue"><span>Chapter</span>01</div>
+          <div class="chapter-body">
+            <p class="chapter-meta">学生時代 ｜ 日本・ペルー・スペイン</p>
+            <h3>異なる文化や価値観に触れた学生時代</h3>
+            <p>日本とペルーにルーツを持ち、小学校卒業後にペルーへ留学。大学時代にはスペインとペルーへの留学を経験しました。異なる文化や生活環境、考え方に触れる中で、物事にはさまざまな見方があることを知りました。</p>
+            <p>一人ひとりの背景や価値観は異なるということは、現在、人と関わる仕事をするうえでも大切にしている考え方の一つです。</p>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="chapter-mark tone-peach"><span>Chapter</span>02</div>
+          <div class="chapter-body">
+            <p class="chapter-meta">南米専門旅行会社 ｜ 約5年間</p>
+            <h3>人と世界をつなぐ旅行業界</h3>
+            <p>自身のルーツを生かし、南米専門の旅行会社にてオペレーターとして勤務。旅行手配や顧客対応、関係者との調整、進行管理などを通じて、お客様の希望や目的に応じたサービスを提供すること、複数の関係者と連携しながら仕事を進めることを経験しました。</p>
+            <p>旅行という、人の人生の中でも特別な時間に関わる仕事を通して、相手の期待やニーズを理解し、形にすることの大切さを学びました。</p>
+            <ul class="chips"><li>顧客対応力</li><li>ニーズを理解する力</li><li>多文化理解</li><li>関係者との調整力</li><li>スケジュール・進行管理</li><li>柔軟な対応力</li></ul>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="chapter-mark tone-lilac"><span>Chapter</span>03</div>
+          <div class="chapter-body">
+            <p class="chapter-meta">役員秘書 ｜ 約1年間</p>
+            <h3>人や組織を支える仕事</h3>
+            <p>コロナ禍による旅行業界の変化をきっかけに、新しいキャリアへ。役員秘書として経営者・役員の業務を支える中で、仕事が円滑に進むための準備や調整、周囲の状況を把握すること、先を見据えて動くことの大切さを学びました。</p>
+            <ul class="chips"><li>バックオフィス業務</li><li>スケジュール調整</li><li>サポート力</li><li>先を見据えた行動</li><li>周囲の状況を把握する力</li></ul>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="chapter-mark tone-blue"><span>Chapter</span>04</div>
+          <div class="chapter-body">
+            <p class="chapter-meta">IT企業 ｜ 約2年間</p>
+            <h3>業務管理と組織運営への理解</h3>
+            <p>IT企業にてITアセットマネジメント（IT資産管理）に従事。業務管理やオペレーション、新人教育などを経験し、人だけではなく、情報や業務を適切に管理することが組織運営において重要であると学びました。働く環境や働き方について深く考えるきっかけとなった時期でもあります。</p>
+            <ul class="chips"><li>IT資産管理</li><li>業務オペレーション</li><li>情報管理</li><li>新人教育</li><li>業務の正確性</li><li>組織内での連携</li></ul>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="chapter-mark tone-rose"><span>Chapter</span>05</div>
+          <div class="chapter-body">
+            <p class="chapter-meta">フリーランスへの転身</p>
+            <h3>自分で働き方を選ぶ</h3>
+            <p>これまでの働き方を見つめ直し、未経験からデザイン・SNS・営業などを学び、フリーランスとして活動を開始。飲食・教育・ウェルネスなど、さまざまな業界のデザイン制作を経験し、SNS運用、オンライン秘書、プロジェクト運営など、活動領域を広げていきました。</p>
+            <p>デザインを学ぶ中で、見た目を整えることだけではなく、「誰に、何を、どのように伝えるのか」を考えることの重要性を実感。この経験は、現在の教育コンテンツ制作や企画、コミュニケーションにもつながっています。</p>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="chapter-mark tone-peach"><span>Chapter</span>06</div>
+          <div class="chapter-body">
+            <p class="chapter-meta">教育・人材育成・組織・コミュニティ</p>
+            <h3>人の成長と、成長できる環境づくりへ</h3>
+            <p>デザインメンターや講師として、人の学びや成長をサポートする仕事に携わるように。受講生一人ひとりに伴走する中で、人の成長にはスキルや知識だけではなく、本人の価値観、目標、生活環境、心理的な状態、周囲との関係など、さまざまな要素が関係していることを実感しました。</p>
+            <p>現在は個人への支援に加え、支援を担う人材の育成、チームマネジメント、教育コンテンツの設計、CS体制の構築、コミュニティ運営など、より多くの人の成長を支えられる環境づくりに取り組んでいます。</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===================== 04 EXPERIENCE ===================== -->
+    <section id="experience" class="section">
+      <header class="section-head">
+        <span class="section-num">04</span>
+        <h2><span class="script">My Experience</span><span class="ja">経験・活動領域</span></h2>
+      </header>
+
+      <ul class="domain-index">
+        <li><a href="#exp-1"><span>01</span>教育・成長支援<em>Education &amp; Mentoring</em></a></li>
+        <li><a href="#exp-2"><span>02</span>人事・人材育成<em>Human Resources &amp; Development</em></a></li>
+        <li><a href="#exp-3"><span>03</span>CS・マネジメント<em>Customer Success &amp; Management</em></a></li>
+        <li><a href="#exp-4"><span>04</span>コミュニティ・企画<em>Community &amp; Planning</em></a></li>
+        <li><a href="#exp-5"><span>05</span>デザイン・マーケティング<em>Design &amp; Marketing</em></a></li>
+        <li><a href="#exp-6"><span>06</span>業務・プロジェクト運営<em>Operations &amp; Project Management</em></a></li>
+      </ul>
+
+      <!-- ① -->
+      <article id="exp-1" class="domain">
+        <div class="domain-head">
+          <span class="domain-num">01</span>
+          <div>
+            <p class="domain-en">Education &amp; Mentoring</p>
+            <h3>教育・<wbr>成長支援</h3>
+          </div>
+        </div>
+        <div class="domain-body prose">
+          <p>副業・フリーランスを目指す人が学ぶスクールで、デザインメンター、講師として活動。これまで<strong>約150名</strong>の受講生を個別に支援してきました。</p>
+          <p>スキルや知識を伝えるだけでなく、受講生一人ひとりの目標や背景、課題、学習状況を把握し、自ら考え、判断し、行動できるようになるための伴走支援を行っています。また、講師としての登壇や教育コンテンツの開発、グループでの学習支援、高校生・大学生への支援など、さまざまな形で教育に携わってきました。</p>
+
+          <details>
+            <summary>具体的な経験を見る</summary>
+            <div class="detail-grid">
+              <div><h4>個別メンタリング</h4><ul><li>受講生との信頼関係構築</li><li>現状や生活環境の把握</li><li>目標・理想像の明確化</li><li>学習計画・行動計画の作成</li><li>学習進捗の確認</li><li>課題の分析・深掘り</li><li>思考や感情の整理</li><li>デザイン制作へのフィードバック</li><li>自己理解や思考の言語化のサポート</li><li>行動を継続するための働きかけ</li><li>自走に向けた支援</li></ul></div>
+              <div><h4>講師・集団教育</h4><ul><li>デザイン講座への登壇</li><li>グループコンサルティング</li><li>質問会・勉強会の開催</li><li>ワークショップの企画</li><li>初心者向けの学習支援</li><li>リサーチ・言語化・目的思考に関する教育</li><li>学びを実践につなげる機会の提供</li></ul></div>
+              <div><h4>教育コンテンツ開発</h4><ul><li>カリキュラムの設計・改善</li><li>学習ロードマップの作成</li><li>教材・講座資料の制作</li><li>ワークシートの設計</li><li>学習ガイドの制作</li><li>学習到達度や成長指標の設計</li><li>初心者が理解しやすい説明・図解の制作</li></ul></div>
+              <div><h4>若年層への教育支援</h4><ul><li>高校生・大学生への支援</li><li>教育プロジェクトへの参画</li><li>Project ZENKAIにおけるTA・運営支援</li><li>若年層が学び、挑戦するための環境づくりへの関わり</li></ul></div>
+            </div>
+          </details>
+
+          <blockquote class="belief">
+            <p class="belief-label">教育に対して大切にしていること</p>
+            <p>知識や正解を教えるだけでは、その人が新しい場面でも同じように考え、行動できるとは限りません。なぜそう考えるのか、何を目的としているのか、どのような基準で判断するのかを理解し、自分自身で考えられるようになることを大切にしています。一人ひとりの習熟度や背景に応じて、ティーチングとコーチングを使い分け、その人の成長につながる関わり方を考えています。</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <!-- ② -->
+      <article id="exp-2" class="domain">
+        <div class="domain-head">
+          <span class="domain-num">02</span>
+          <div>
+            <p class="domain-en">Human Resources &amp; Development</p>
+            <h3>人事・<wbr>人材育成</h3>
+          </div>
+        </div>
+        <div class="domain-body prose">
+          <p>コーチング事業における人事事務・採用アシスタントの経験に加え、教育事業におけるメンターや講師の採用・育成に携わっています。</p>
+          <p>採用して終わりではなく、採用された人が持っている強みを生かし、役割の中で力を発揮できるようになるまでの支援に関心を持っています。メンター自身をメンタリングする立場として、人材一人ひとりの課題や成長段階を把握し、育成施策を企画・実施しています。</p>
+
+          <details>
+            <summary>具体的な経験を見る</summary>
+            <div class="detail-grid">
+              <div><h4>採用・人事</h4><ul><li>Wantedlyを活用した採用支援</li><li>人事・採用事務</li><li>採用候補者とのコミュニケーション</li><li>メンター・講師の採用面談</li><li>経験・強み・適性の把握</li><li>採用後の育成・オンボーディング</li><li>採用目的や求める人材像を踏まえた候補者対応</li></ul></div>
+              <div><h4>人材育成</h4><ul><li>メンター一人ひとりの課題や強みの把握</li><li>個別の成長段階に応じた育成</li><li>メンタリング内容へのフィードバック</li><li>メンター向け勉強会の企画・実施</li><li>ロールプレイングによる実践教育</li><li>受講生への支援事例の分析</li><li>育成ロードマップの設計</li><li>評価指標・共通基準の整備</li><li>ナレッジ共有の促進</li></ul></div>
+            </div>
+          </details>
+
+          <blockquote class="belief">
+            <p class="belief-label">人材育成に対して大切にしていること</p>
+            <p>方法や手順を伝えることだけではなく、なぜその対応が必要なのか、どのような視点で相手を理解しているのかという、思考や判断の背景まで育てることを意識しています。人材一人ひとりには異なる経験や強みがあるからこそ、一律の方法で教育するのではなく、個々の成長課題に応じた関わりを大切にしています。</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <!-- ③ -->
+      <article id="exp-3" class="domain">
+        <div class="domain-head">
+          <span class="domain-num">03</span>
+          <div>
+            <p class="domain-en">Customer Success &amp; Management</p>
+            <h3>カスタマーサクセス・<wbr>マネジメント</h3>
+          </div>
+        </div>
+        <div class="domain-body prose">
+          <p>受講生<strong>1,000名超</strong>の教育事業にて、CS体制の構築・改善、受講生支援、チームマネジメント、教育品質の向上に携わっています。</p>
+          <p>受講生個人への支援だけではなく、教育サービス全体を俯瞰し、受講生が学習を継続し、成長や成果につなげられるような支援体制を考えています。現場で起きている課題を把握し、個別対応で終わらせるのではなく、運用や仕組み、教育内容、チーム間の連携の改善につなげています。</p>
+
+          <div class="layers">
+            <p class="layers-title">関わっている4つのレイヤー</p>
+            <ol>
+              <li class="layer l1"><span>Organization</span><strong>事業・組織｜CS体制構築</strong><em>受講生体験・支援品質・サービス改善・部署間連携</em></li>
+              <li class="layer l2"><span>Team</span><strong>チーム｜人材育成・マネジメント</strong><em>メンター・講師の育成・チーム運営・ナレッジ共有</em></li>
+              <li class="layer l3"><span>Group</span><strong>集団｜講師・学習環境づくり</strong><em>講座・教材・グルコン・コミュニティ</em></li>
+              <li class="layer l4"><span>Individual</span><strong>個人｜メンタリング・成長支援</strong><em>1on1・目標設定・課題分析・行動支援</em></li>
+            </ol>
+          </div>
+
+          <details>
+            <summary>具体的な経験を見る</summary>
+            <div class="detail-grid">
+              <div><h4>カスタマーサクセス</h4><ul><li>受講生の学習体験の設計・改善</li><li>支援品質の把握</li><li>満足度や受講生の声の分析</li><li>受講生の課題・リスクの早期把握</li><li>目標達成に向けた支援方法の検討</li><li>学習継続に向けた施策の企画</li><li>受講生への情報提供・活用ガイドの制作</li><li>支援に関わる部署間の連携</li></ul></div>
+              <div><h4>チームマネジメント</h4><ul><li>チームの現状・課題の把握</li><li>メンバーの強みや成長課題の分析</li><li>個々の状況に応じた育成・支援</li><li>チームの方針・目標の設計</li><li>相談・振り返りの機会づくり</li><li>チーム全体の支援品質向上</li><li>ナレッジ共有と横の連携の促進</li></ul></div>
+              <div><h4>業務改善・仕組み化</h4><ul><li>支援フローの設計・改善</li><li>マニュアル・対応ガイドの制作</li><li>情報共有ルールの整備</li><li>判断基準の明確化</li><li>属人的な支援に対する共通指標の設計</li><li>連携時の情報伝達・引き継ぎの改善</li><li>現場の課題から改善施策を立案</li></ul></div>
+            </div>
+          </details>
+
+          <blockquote class="belief">
+            <p class="belief-label">CS・マネジメントに対して大切にしていること</p>
+            <p>一人ひとりに丁寧に向き合うことと、チーム全体として安定した支援を提供することの両方を大切にしています。個人の経験や強みに頼るだけではなく、良い支援を他の人も実践できるように言語化し、仕組みとして残すことを意識しています。</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <!-- ④ -->
+      <article id="exp-4" class="domain">
+        <div class="domain-head">
+          <span class="domain-num">04</span>
+          <div>
+            <p class="domain-en">Community Management &amp; Planning</p>
+            <h3>コミュニティ・<wbr>企画</h3>
+          </div>
+        </div>
+        <div class="domain-body prose">
+          <p>教育事業におけるコミュニティ運営やグループコンサルティングの統括を通じて、人が学び、人とつながり、挑戦を継続できる場づくりに携わっています。オンラインでの学習環境だけではなく、オフラインでの交流会やイベントなど、人と人が直接つながる機会の企画にも関わっています。</p>
+          <p>学びや交流の機会を提供するだけではなく、その機会がどのような気づきや変化につながったのかを考えながら、企画・運営・改善を行っています。</p>
+
+          <details>
+            <summary>具体的な経験を見る</summary>
+            <div class="detail-grid">
+              <div><h4>グループコンサルティング・講座運営</h4><ul><li>講座全体の企画・統括</li><li>月間テーマの設計</li><li>受講生ニーズを踏まえた講座企画</li><li>講師の経験・強みの把握</li><li>講師の採用・登壇調整</li><li>講座内容の設計・改善</li><li>講師と受講生をつなぐ企画</li><li>特別講座・インタビュー企画</li></ul></div>
+              <div><h4>コミュニティ運営</h4><ul><li>学習者同士の交流促進</li><li>オンライン・オフライン交流会</li><li>作業会・朝活の企画</li><li>コミュニケーションの活性化</li><li>受講生の声・ニーズの収集</li><li>コミュニティの文化づくり</li><li>参加しやすい導線の設計</li></ul></div>
+              <div><h4>イベント・プロジェクト企画</h4><ul><li>ワークショップ</li><li>オフ会</li><li>特別イベント</li><li>コンペティション企画</li><li>インタビュー企画</li><li>分野横断型の学習企画</li><li>合宿・実践型学習プログラムの企画検討</li></ul></div>
+              <div><h4>企画の効果検証</h4><ul><li>参加率の分析</li><li>参加者のアウトプットの確認</li><li>受講生の声の収集</li><li>学習や行動の変化の把握</li><li>企画内容・告知・参加導線の改善</li></ul></div>
+            </div>
+          </details>
+
+          <blockquote class="belief">
+            <p class="belief-label">コミュニティに対して大切にしていること</p>
+            <p>人は一人で挑戦し続けることが難しいときもあります。前に進んでいるときだけではなく、立ち止まったときや自信をなくしたときにも戻ってこられるような場所があることは、学びや挑戦を継続するうえで大切だと考えています。人との出会いやつながりによって、新しい考え方や可能性に気づける。そんな場所をつくることに関心があります。</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <!-- ⑤ -->
+      <article id="exp-5" class="domain">
+        <div class="domain-head">
+          <span class="domain-num">05</span>
+          <div>
+            <p class="domain-en">Design &amp; Marketing</p>
+            <h3>デザイン・<wbr>マーケティング</h3>
+          </div>
+        </div>
+        <div class="domain-body prose">
+          <p>フリーランスとして、飲食・教育・ウェルネスなど、幅広い業界のデザイン制作やSNS運用を経験してきました。見た目の美しさだけではなく、目的やターゲット、伝えたい価値、相手に起こしてほしい行動を考えることを大切にしています。</p>
+          <p>現在は教育教材や図解、運営資料、講座告知、サービス説明などにおいてもデザインの経験を生かし、情報や考えを視覚的に伝えることに取り組んでいます。</p>
+
+          <details>
+            <summary>具体的な経験を見る</summary>
+            <div class="detail-grid">
+              <div><h4>デザイン制作</h4><ul><li>SNSクリエイティブ</li><li>告知・イベント画像</li><li>教育コンテンツ</li><li>講座資料</li><li>ワークシート</li><li>図解・インフォグラフィック</li><li>事業・サービス紹介資料</li><li>運営・社内共有資料</li></ul></div>
+              <div><h4>マーケティング視点での制作</h4><ul><li>制作物の目的の整理</li><li>ターゲット理解</li><li>顧客のニーズや課題の把握</li><li>リサーチ</li><li>競合・参考事例の分析</li><li>情報設計</li><li>訴求やメッセージの整理</li><li>相手視点での表現方法の検討</li></ul></div>
+              <div><h4>SNS・情報発信</h4><ul><li>SNS運用</li><li>コンテンツ企画</li><li>情報発信の目的やテーマの整理</li><li>クリエイティブ制作</li><li>サービスや活動の魅力の言語化・視覚化</li></ul></div>
+            </div>
+          </details>
+
+          <blockquote class="belief">
+            <p class="belief-label">デザインに対して大切にしていること</p>
+            <p>デザインは、単にきれいなものをつくることではなく、人やサービスが持っている思いや価値を相手に届けるための手段だと考えています。特に、複雑な内容や抽象的な考えを整理し、相手が理解しやすい形にすることに関心があります。デザイン・言語化・教育・マーケティングは、別々の領域ではなく、人に価値を届けるという点でつながっていると感じています。</p>
+          </blockquote>
+        </div>
+      </article>
+
+      <!-- ⑥ -->
+      <article id="exp-6" class="domain">
+        <div class="domain-head">
+          <span class="domain-num">06</span>
+          <div>
+            <p class="domain-en">Operations &amp; Project Management</p>
+            <h3>業務・<wbr>プロジェクト運営</h3>
+          </div>
+        </div>
+        <div class="domain-body prose">
+          <p>旅行会社、役員秘書、IT企業、オンライン秘書、教育事業の運営などを通じて、さまざまな業務・プロジェクトのサポートに携わってきました。複数の関係者と連携しながら必要な情報を整理し、仕事が円滑に進むように調整することや、現場の課題を把握し、より良い進め方を考えることを経験してきました。</p>
+
+          <details>
+            <summary>具体的な経験を見る</summary>
+            <ul class="chips loose"><li>旅行関連の手配業務</li><li>顧客対応</li><li>役員秘書</li><li>スケジュール調整</li><li>ITアセットマネジメント</li><li>オンライン秘書</li><li>バックオフィス業務</li><li>人事事務</li><li>プロジェクトの進行管理</li><li>関係者間のコミュニケーション</li><li>情報整理・共有</li><li>マニュアル制作</li><li>業務フローの設計・改善</li><li>イベント・教育事業の運営支援</li></ul>
+          </details>
+
+          <blockquote class="belief">
+            <p class="belief-label">業務・プロジェクト運営に対して大切にしていること</p>
+            <p>一人の力だけで仕事を進めるのではなく、関わる人たちがそれぞれの役割の中で力を発揮できるように、情報や環境を整えることを大切にしています。また、現場で起きていることと、全体として目指しているものの両方を把握しながら、より良い方法を考えることを意識しています。</p>
+          </blockquote>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== 05 PROJECTS ===================== -->
+    <section id="projects" class="section">
+      <header class="section-head">
+        <span class="section-num">05</span>
+        <h2><span class="script">My Projects</span><span class="ja">具体的な取り組み</span></h2>
+      </header>
+
+      <div class="stats">
+        <div class="stat"><p class="stat-label">携わっているスクールの規模</p><p class="stat-num">1,000<span>名超</span></p></div>
+        <div class="stat"><p class="stat-label">個別メンタリング経験</p><p class="stat-num"><small>約</small>150<span>名</span></p></div>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <p class="project-no">Project 01</p>
+          <h3>教育事業における受講生支援・<wbr>CS体制構築</h3>
+          <p class="project-bg">受講生がスキルを学ぶだけではなく、学んだことを実践し、自分の目標や成果につなげるためには、個別の支援と学習環境の両方が必要です。</p>
+          <ul class="dot-list"><li>受講生一人ひとりの目標や課題の把握</li><li>学習段階ごとの支援方法の設計</li><li>メンター間の支援品質の統一</li><li>受講生の状況に応じた支援や連携</li><li>入会から次の学習フェーズへの引き継ぎの改善</li><li>受講生の学習体験・継続支援の改善</li></ul>
+          <p class="project-role"><span>Role</span>現場のメンターとしての経験を生かしながら、チームやサービス全体の支援品質を高めるための体制づくりにも取り組む。</p>
+        </article>
+
+        <article class="project">
+          <p class="project-no">Project 02</p>
+          <h3>メンター人材の採用・<wbr>育成・<wbr>マネジメント</h3>
+          <p class="project-bg">受講生に質の高い支援を届けるためには、支援を行うメンター自身が成長できる環境も必要です。</p>
+          <ul class="dot-list"><li>個々のメンターの強みや課題の把握</li><li>メンタリングスキルの育成</li><li>成長段階に応じた勉強会</li><li>実践を通じたロールプレイング</li><li>具体的な受講生ケースの分析</li><li>支援方法や判断基準の言語化</li><li>育成ロードマップの設計</li><li>チーム内のナレッジ共有</li></ul>
+          <p class="project-role"><span>Role</span>メンターをメンタリングする立場として、一人ひとりの成長を支援しながら、チーム全体の教育品質を高めるための環境を整える。</p>
+        </article>
+
+        <article class="project">
+          <p class="project-no">Project 03</p>
+          <h3>教育カリキュラム・<wbr>学習教材開発</h3>
+          <p class="project-bg">未経験から学ぶ受講生が知識を身につけるだけではなく、その知識を実際の仕事や新しい場面で活用できるような教育が必要だと考えています。</p>
+          <ul class="dot-list"><li>初心者向けデザイン教育の設計</li><li>リサーチ・目的思考・言語化の教材開発</li><li>学習段階に応じた課題設計の検討</li><li>成長度合いを確認する指標づくり</li><li>ワークシートや学習ロードマップの制作</li><li>メンター向け指導マニュアルの作成</li></ul>
+          <p class="project-role"><span>Role</span>教育の目的を整理し、受講生にどのような力を身につけてもらうのかを考えながら、実践につながる教材や学習方法を設計する。</p>
+        </article>
+
+        <article class="project">
+          <p class="project-no">Project 04</p>
+          <h3>学びの機会・<wbr>コミュニティの企画運営</h3>
+          <p class="project-bg">個別の学習だけでは得られない気づきや刺激、人とのつながりを通じた成長の機会をつくるための取り組みです。</p>
+          <ul class="dot-list"><li>月間のグルコン・講座設計</li><li>受講生ニーズに基づいたテーマ選定</li><li>講師の経験を生かした学習企画</li><li>インタビュー・特別講座</li><li>作業会・交流会・オフ会</li><li>参加率やアウトプットの分析</li><li>受講生の変化を踏まえた企画改善</li></ul>
+          <p class="project-role"><span>Role</span>受講生・講師・運営をつなぎながら、学びと実践、人とのつながりが生まれる環境をつくる。</p>
+        </article>
+
+        <article class="project">
+          <p class="project-no">Project 05</p>
+          <h3>高校生・<wbr>大学生への教育支援</h3>
+          <ul class="dot-list"><li>高校生・大学生への支援</li><li>教育プロジェクトへの参画</li><li>TAや運営に関わるメンバーへのサポート</li><li>学びや挑戦の機会を提供する活動への関わり</li></ul>
+          <p class="project-role"><span>Next</span>社会人になってからのキャリア支援だけでなく、より早い段階で自分自身を理解し、さまざまな価値観や生き方に触れ、自分の未来を考えるきっかけをつくる教育にも関心を持っています。</p>
+        </article>
+
+        <article class="project">
+          <p class="project-no">Project 06</p>
+          <h3>デザイン・<wbr>マーケティング・<wbr>情報の可視化</h3>
+          <ul class="dot-list"><li>SNSクリエイティブ制作</li><li>教育教材・講座資料制作</li><li>告知画像・イベント関連デザイン</li><li>サービスや活動内容の図解</li><li>事業・チーム方針の可視化</li><li>学習ロードマップの制作</li><li>マーケティング視点を踏まえたデザイン</li></ul>
+          <p class="project-role"><span>Role</span>相手に何を伝えたいのか、どのような情報が必要なのかを整理したうえで、伝わりやすい構成や表現を考え、デザインとして形にする。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== 06 STRENGTHS ===================== -->
+    <section id="strengths" class="section">
+      <header class="section-head">
+        <span class="section-num">06</span>
+        <h2><span class="script">My Strengths</span><span class="ja">経験を通じて培ってきた力</span></h2>
+      </header>
+
+      <div class="strengths">
+        <article class="strength">
+          <p class="strength-no">01</p>
+          <h3>人を理解し、成長を支える力</h3>
+          <p>相手の言葉や行動だけで判断するのではなく、その背景にある価値観、目標、感情、課題、環境を理解しようとする力。一人ひとりがどのような状態にあり、何が成長を妨げているのか、どんな関わりが必要なのかを考え、本人が自分の力で前に進めるように支援することを大切にしています。</p>
+          <ul class="chips"><li>傾聴</li><li>関係構築</li><li>課題発見・課題分析</li><li>仮説を立てる力</li><li>目標設定</li><li>思考の整理・言語化支援</li><li>フィードバック</li><li>行動促進・伴走支援</li></ul>
+          <p class="related"><span>Related</span>メンタリング、受講生支援、高校生・大学生への支援、人材育成</p>
+        </article>
+
+        <article class="strength">
+          <p class="strength-no">02</p>
+          <h3>学びを設計し、人を育てる力</h3>
+          <p>何を伝えるかだけではなく、相手が何を理解し、どのような状態になり、どんな行動ができるようになることを目指すのかを考える力。学ぶ人の目標や習熟度に応じて、学習内容や伝え方、実践の機会を設計し、学びが成長につながるプロセスを考えています。</p>
+          <ul class="chips"><li>教育目的の設定</li><li>カリキュラム設計</li><li>講座構成</li><li>教材・ワークシート制作</li><li>学習ロードマップ設計</li><li>ティーチング</li><li>育成計画</li><li>成長指標の設計</li><li>個々に応じた教育方法の検討</li></ul>
+          <p class="related"><span>Related</span>講師、デザインメンター、教育コンテンツ開発、メンター・講師の育成、新人教育</p>
+        </article>
+
+        <article class="strength">
+          <p class="strength-no">03</p>
+          <h3>人や組織が機能する仕組みをつくる力</h3>
+          <p>目の前の課題に対応するだけではなく、その課題がなぜ発生しているのか、組織や仕組みとして改善できることはないかを考える力。一人ひとりが役割の中で力を発揮し、チーム全体として価値を提供できるような環境づくりを意識しています。</p>
+          <ul class="chips"><li>チームマネジメント</li><li>現状分析</li><li>課題の構造化</li><li>育成体制の設計</li><li>業務フローの改善</li><li>マニュアル制作</li><li>情報共有の仕組み化</li><li>部署間連携</li><li>ナレッジ共有</li><li>支援品質の標準化</li></ul>
+          <p class="related"><span>Related</span>CS体制構築、チームマネジメント、人材育成、IT資産管理、教育事業の運営</p>
+        </article>
+
+        <article class="strength">
+          <p class="strength-no">04</p>
+          <h3>課題から企画や価値を生み出す力</h3>
+          <p>今ある課題やニーズに対して、既存の方法だけではなく、さまざまな視点や経験を掛け合わせながら新しいアプローチを考える力。企画の目的や対象者を整理し、どのような形であれば相手に価値が届くのかを考えることが好きです。</p>
+          <ul class="chips"><li>課題発見</li><li>アイデアの創出</li><li>企画立案</li><li>ターゲット理解</li><li>リサーチ</li><li>顧客視点</li><li>コンテンツ設計</li><li>デザイン制作</li><li>情報の可視化</li><li>企画の振り返り・改善</li></ul>
+          <p class="related"><span>Related</span>講座企画、イベント企画、コミュニティ施策、デザイン制作、SNS運用、教育コンテンツ開発</p>
+        </article>
+
+        <article class="strength">
+          <p class="strength-no">05</p>
+          <h3>人をつなぎ、場をつくる力</h3>
+          <p>人と人とのつながりや、関係性の中から生まれる学び、気づき、新しい可能性を大切にしています。異なる経験や強みを持つ人たちが関わることで、一人では得られなかった視点や機会が生まれるような場づくりに取り組んでいます。</p>
+          <ul class="chips"><li>コミュニケーション</li><li>関係構築</li><li>ファシリテーション</li><li>コミュニティ運営</li><li>イベント企画・運営</li><li>関係者間の調整</li><li>ナレッジ共有</li><li>参加や交流の促進</li><li>チーム文化づくり</li></ul>
+          <p class="related"><span>Related</span>グルコン統括、コミュニティ運営、交流会・オフ会、講師との連携、人材マネジメント</p>
+        </article>
+
+        <article class="strength">
+          <p class="strength-no">06</p>
+          <h3>多様な視点から物事を捉える力</h3>
+          <p>日本とペルーという異なる文化の中で育った経験や、旅行、秘書、IT、教育、デザインなど幅広い仕事を経験してきたことから、物事を一つの立場や視点だけで捉えないことを大切にしています。相手の背景や立場によって異なる考え方があることを理解しながら、より良い方法を考えるようにしています。</p>
+          <ul class="chips"><li>多文化理解</li><li>相手視点</li><li>多角的な思考</li><li>異なる立場への理解</li><li>関係者との調整</li><li>状況に応じた柔軟な対応</li></ul>
+          <p class="related"><span>Related</span>海外留学、旅行会社、役員秘書、IT企業、複数領域でのフリーランス活動</p>
+        </article>
+      </div>
+
+      <div class="clifton">
+        <p class="clifton-title"><span class="script-inline">my</span> CliftonStrengths<em>私の資質</em></p>
+        <ul class="clifton-list">
+          <li class="tone-rose"><strong>成長促進</strong><span>Developer</span><p>人の可能性や小さな成長に気づき、その人がさらに成長していくことに喜びを感じる。</p></li>
+          <li class="tone-peach"><strong>共感性</strong><span>Empathy</span><p>相手の感情や背景を理解し、相手の立場に立って考えることを大切にする。</p></li>
+          <li class="tone-lilac"><strong>親密性</strong><span>Relator</span><p>表面的な関係ではなく、互いに信頼し、本音で向き合える関係を大切にする。</p></li>
+          <li class="tone-blue"><strong>着想</strong><span>Ideation</span><p>異なる考え方や経験を掛け合わせ、新しいアイデアや可能性を考えることが好き。</p></li>
+          <li class="tone-cream"><strong>慎重さ</strong><span>Deliberative</span><p>物事を進める際に、関係する人や背景、先に起こり得ることも考えながら判断する。</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 07 VALUES ===================== -->
+    <section id="values" class="section values-section">
+      <header class="section-head">
+        <span class="section-num">07</span>
+        <h2><span class="script">My Values</span><span class="ja">大切にしている価値観</span></h2>
+      </header>
+
+      <div class="values-intro">
+        <div class="values-visual" aria-hidden="true"><span></span></div>
+        <p>経歴やスキルからは「何をしてきた人なのか」が分かります。<br>ここでは、わたしが<strong>何を大切にして</strong>仕事や人と向き合っているのかをお伝えします。</p>
+      </div>
+
+      <ol class="values">
+        <li>
+          <span class="value-no">i.</span>
+          <h3>人を大切にする</h3>
+          <p>私が大切にしていることの根本には、いつも「人」があります。仕事の成果や目標も大切ですが、その先には必ず人がいることを忘れずにいたいと思っています。相手がどのような思いを持ち、どのような背景があり、何を大切にしているのかを理解しようとする姿勢を持ち続けたいです。</p>
+        </li>
+        <li>
+          <span class="value-no">ii.</span>
+          <h3>一人ひとりの可能性を信じる</h3>
+          <p>人にはそれぞれ異なる経験や価値観、強みがあり、自分ではまだ気づいていない可能性もあると考えています。今の状態やできていないことだけでその人を見るのではなく、その人がこれからどう成長していけるのか、どんな可能性があるのかを考えることを大切にしています。</p>
+        </li>
+        <li>
+          <span class="value-no">iii.</span>
+          <h3>人とのつながりを大切にする</h3>
+          <p>これまで自分自身も、さまざまな人との出会いやつながりによって、新しい考え方や挑戦の機会を得てきました。一人では経験できなかったことに出会えたり、自分では思いつかなかった可能性に気づけたりするのも、人とのつながりがあるからだと感じています。お互いを尊重し、応援し合い、共に成長できる関係を築いていきたいです。</p>
+        </li>
+        <li>
+          <span class="value-no">iv.</span>
+          <h3>安心して挑戦できる環境をつくる</h3>
+          <p>挑戦することには、不安や迷いが伴うこともあります。だからこそ、分からないことを分からないと言えること、失敗してもまた挑戦できること、必要なときに周囲を頼れることが大切だと思っています。安心できる環境の中で、一人ひとりが自分らしく挑戦し、少しずつ可能性を広げていけるような場をつくりたいです。</p>
+        </li>
+        <li>
+          <span class="value-no">v.</span>
+          <h3>自分自身も学び、成長し続ける</h3>
+          <p>人の成長を支援する仕事に関わるからこそ、自分自身も学び続ける姿勢を持ちたいと考えています。これまでの経験や考え方だけにとらわれず、新しい知識や異なる価値観に触れながら、自分自身の視野や可能性も広げていきたいです。</p>
+        </li>
+        <li>
+          <span class="value-no">vi.</span>
+          <h3>人が自分の人生を選択できること</h3>
+          <p>誰かが決めた正解に従うだけではなく、自分が何を大切にしたいのか、どのような人生を歩みたいのかを考え、自分自身で選択できることを大切にしています。自分の可能性に気づき、やりたいと思ったことに挑戦できる人が増えていくことを願っています。</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===================== 08 INTERESTS ===================== -->
+    <section id="interests" class="section">
+      <header class="section-head">
+        <span class="section-num">08</span>
+        <h2><span class="script">My Interests</span><span class="ja">これから深めていきたいこと</span></h2>
+      </header>
+
+      <div class="interests">
+        <article class="interest tone-lilac">
+          <h3>心理学・<wbr>脳科学・<wbr>教育学</h3>
+          <p>人はどのように物事を捉え、学び、行動し、成長していくのか。人の思考や感情、行動、学習の仕組みについて体系的に学び、これまでの教育・人材育成・成長支援の経験をさらに深めていきたいです。</p>
+          <ul class="chips small"><li>人の発達・成長</li><li>思考や認知の仕組み</li><li>感情と行動</li><li>学習・記憶・習慣</li><li>モチベーション</li><li>自己効力感</li><li>教育方法</li><li>個人差に応じた支援</li></ul>
+        </article>
+        <article class="interest tone-rose">
+          <h3>コーチング・<wbr>自己理解</h3>
+          <p>自分自身を理解し、自分が大切にしたいことに気づき、自分らしい人生を選択することに関心があります。コーチングや対話を通して、人が自分の内面と向き合い、新しい可能性に気づくための支援について学びを深めていきたいです。</p>
+          <ul class="chips small"><li>自己理解</li><li>価値観の明確化</li><li>キャリア形成</li><li>思考・感情の整理</li><li>対話</li><li>自己受容</li><li>行動変容</li><li>自分らしい生き方</li></ul>
+        </article>
+        <article class="interest tone-peach">
+          <h3>女性・<wbr>子ども・<wbr>若年層への支援</h3>
+          <p>子どもや若年層が、早い段階からさまざまな価値観や生き方に触れ、自分の可能性について考える機会を持つことに関心があります。また、女性がライフステージの変化の中でも、自分自身の人生や働き方を選択し、挑戦できるための学びや支援についても探究していきたいです。</p>
+          <ul class="chips small"><li>キャリア教育</li><li>子どもの自己理解</li><li>高校生・大学生の成長支援</li><li>女性のキャリアやライフデザイン</li><li>親子のコミュニケーション</li><li>家庭と教育</li><li>挑戦できる環境づくり</li></ul>
+        </article>
+        <article class="interest tone-blue">
+          <h3>教育・<wbr>人材育成・<wbr>コミュニティ</h3>
+          <p>個人の成長支援だけではなく、人が学び、交流し、お互いを刺激し合いながら成長できる環境に関心があります。教育のあり方や組織の中での人材育成、人とのつながりを通じた学びについて考えていきたいです。</p>
+          <ul class="chips small"><li>成人教育</li><li>体験を通じた学び</li><li>人材育成・組織開発</li><li>コミュニティデザイン</li><li>学習環境設計</li><li>チーム文化</li><li>人が成長できる組織づくり</li></ul>
+        </article>
+        <article class="interest tone-cream">
+          <h3>マーケティング・<wbr>企画</h3>
+          <p>サービスや活動が持っている本質的な価値を理解し、それを必要としている人に届けるためのマーケティングや企画に関心があります。顧客理解、サービス企画、情報発信、体験設計など、より幅広い視点で価値を届ける方法を学んでいきたいです。</p>
+          <ul class="chips small"><li>顧客理解</li><li>マーケティング戦略</li><li>ブランドづくり</li><li>コンテンツ企画</li><li>SNS・PR</li><li>サービス企画</li><li>顧客体験</li><li>クリエイティブ</li></ul>
+        </article>
+        <article class="interest tone-rose">
+          <h3>旅行・<wbr>PR・<wbr>イベント・<wbr>体験づくり</h3>
+          <p>南米専門旅行会社での経験もあり、現在も旅行や異文化、人の心に残る体験づくりに関心があります。旅行やイベント、PR、SNSなどを通じて、人が新しい場所や考え方、人とのつながりに出会うきっかけをつくることにも興味があります。</p>
+          <ul class="chips small"><li>旅行業界</li><li>観光・地域の魅力発信</li><li>PR・SNS企画</li><li>国内外の文化交流</li><li>イベント企画</li><li>人の記憶に残る体験づくり</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== 09 CONTACT ===================== -->
+    <section id="contact" class="section">
+      <header class="section-head">
+        <span class="section-num">09</span>
+        <h2><span class="script">Contact</span><span class="ja">人とのご縁を大切に</span></h2>
       </header>
 
       <div class="contact-card">
-        <p class="contact-big">Let's create <em>something lovely</em> together.</p>
-        <p>お気軽にご連絡ください。</p>
+        <p class="contact-big">Let's <em>connect</em> &amp; grow together.</p>
+        <div class="contact-text">
+          <p>これまで、さまざまな人との出会いやご縁を通じて、新しい経験や学びの機会をいただいてきました。</p>
+          <p>教育、人材育成、コミュニティ、デザイン、企画など、これまで携わってきた領域だけでなく、異なる分野で活動されている方ともつながり、新しい価値観や考え方に触れていきたいと思っています。</p>
+          <p>お仕事のこと、活動のこと、お互いの関心のあることなど、さまざまなお話ができたら嬉しいです。<br>素敵なご縁につながることを楽しみにしています。</p>
+        </div>
+        <!-- 連絡先のリンクは href="#" の部分を実際のURLに書き換えてください -->
         <ul class="contact-links">
-          <li><a href="https://github.com/reirapu0816-glitch" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.pinterest.jp/reirapu0816/" target="_blank" rel="noopener">Pinterest</a></li>
           <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Mail</a></li>
         </ul>
       </div>
     </section>
@@ -160,14 +604,12 @@
   </main>
 
   <footer class="site-footer">
-    <p class="footer-script">thank you</p>
-    <p>&copy; <span id="year"></span> Your Name</p>
+    <p class="footer-script">with love</p>
+    <p>&copy; <span id="year"></span> Ai Patricia Figueroa</p>
   </footer>
 
   <script>
-    const y = new Date().getFullYear();
-    document.getElementById('year').textContent = y;
-    document.getElementById('year-side').textContent = y;
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
