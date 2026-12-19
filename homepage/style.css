@@ -812,6 +812,7 @@ details > :not(summary) { padding: 0 22px 22px; }
   .clifton { padding: 40px 18px; }
   .clifton-list { grid-template-columns: 1fr; }
   .values-intro { flex-direction: column; text-align: center; gap: 24px; }
+  .values-intro p { word-break: keep-all; overflow-wrap: anywhere; }
   .belief { padding: 22px 20px; }
   .contact-card { padding: 56px 22px; }
 }
