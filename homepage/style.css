@@ -1,17 +1,17 @@
 /* ===== 色やフォントはここでまとめて変更できます ===== */
 :root {
-  /* ピーチ×ピンクのあたたかい配色 */
-  --bg: #fdf5ef;          /* 背景（ピーチがかったクリーム） */
+  /* コーラルローズ：ピーチを残した明るめのピンク */
+  --bg: #fdf4ee;          /* 背景（ピーチがかったクリーム） */
   --surface: #fffaf6;     /* カード */
   --text: #4d2430;        /* 文字（ワイン色） */
-  --text-soft: #9b7474;   /* 薄い文字 */
-  --line: #f2ddd4;        /* 細い線 */
-  --rose: #f8d4d0;        /* ブラッシュピンク */
-  --dusty: #d9767c;       /* コーラルピンク（アクセント） */
-  --peach: #fbdcc8;       /* ピーチ */
-  --blue: #fde9de;        /* 淡いアプリコット */
-  --lilac: #f7d3d3;       /* 淡いローズ */
-  --cream: #fdf0e6;       /* クリーム */
+  --text-soft: #9b6f72;   /* 薄い文字 */
+  --line: #f3d6cf;        /* 細い線 */
+  --rose: #f8c3c8;        /* ローズピンク */
+  --dusty: #e0607a;       /* コーラルピンク（アクセント） */
+  --peach: #fbcfb5;       /* ピーチ */
+  --blue: #fde1d6;        /* 淡いアプリコット */
+  --lilac: #f6c6c9;       /* 淡いローズ */
+  --cream: #fdeee4;       /* クリーム */
 
   --serif-en: 'Cormorant Garamond', 'Times New Roman', serif;
   --script: 'Pinyon Script', cursive;
@@ -89,7 +89,7 @@ strong { font-weight: 500; background: linear-gradient(transparent 60%, var(--ro
   align-items: center;
   padding: 60px 6vw 120px;
   background:
-    linear-gradient(90deg, rgba(253, 245, 239, .96) 0%, rgba(253, 245, 239, .82) 38%, rgba(253, 245, 239, 0) 66%),
+    linear-gradient(90deg, rgba(253, 244, 238, .96) 0%, rgba(253, 244, 238, .82) 38%, rgba(253, 244, 238, 0) 66%),
     url('images/hero-ranunculus.jpg') right center / cover no-repeat;
   margin-top: -66px;
   padding-top: 126px;
@@ -334,7 +334,7 @@ strong { font-weight: 500; background: linear-gradient(transparent 60%, var(--ro
   text-align: center;
   padding: 60px 24px;
   background:
-    linear-gradient(rgba(253, 245, 239, .35), rgba(253, 245, 239, .35)),
+    linear-gradient(rgba(253, 244, 238, .35), rgba(253, 244, 238, .35)),
     url('images/petals.jpg') center / cover no-repeat;
 }
 
@@ -519,7 +519,7 @@ details > :not(summary) { padding: 0 22px 22px; }
   margin-top: 28px;
   padding: 26px 30px;
   border-radius: 18px;
-  background: linear-gradient(135deg, rgba(243, 211, 211, .45), rgba(246, 220, 198, .45));
+  background: linear-gradient(135deg, rgba(248, 195, 200, .45), rgba(251, 207, 181, .45));
   font-size: 0.92rem;
 }
 .belief-label {
@@ -683,7 +683,7 @@ details > :not(summary) { padding: 0 22px 22px; }
   padding: 80px 40px;
   border-radius: 28px;
   background:
-    linear-gradient(rgba(253, 245, 239, .72), rgba(253, 245, 239, .72)),
+    linear-gradient(rgba(253, 244, 238, .72), rgba(253, 244, 238, .72)),
     url('images/petals.jpg') center / cover no-repeat;
 }
 .contact-big {
@@ -785,7 +785,7 @@ details > :not(summary) { padding: 0 22px 22px; }
     padding: 110px 22px 120px;
     align-items: flex-end;
     background:
-      linear-gradient(180deg, rgba(253, 245, 239, .2) 0%, rgba(253, 245, 239, .88) 42%, rgba(253, 245, 239, .97) 100%),
+      linear-gradient(180deg, rgba(253, 244, 238, .2) 0%, rgba(253, 244, 238, .88) 42%, rgba(253, 244, 238, .97) 100%),
       url('images/hero-ranunculus.jpg') 78% top / auto 52vh no-repeat,
       var(--bg);
   }
